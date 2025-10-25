@@ -122,7 +122,7 @@ export const JOURNAL_ENTRIES: JournalEntry[] = [
       { url: '/dashain.jpg', description: 'her eyes..' },
       { url: '/dashain01.jpg'},
       { url: '/dashain02.mp4', description: 'mela ma mithi..' },
-      { url: '/hair_clip.mp4.jpg', description: 'bought this in mela' },
+      { url: '/hair_clip.mp4', description: 'bought this in mela' },
       { url: '/ice_cream.jpg', description: 'mela ma ice cream party for all the kids..ani return aune time pheri 2kg ice cream' },
     ]
   },
@@ -155,6 +155,29 @@ export const JOURNAL_ENTRIES: JournalEntry[] = [
     items: [
       { url: '/bird02.mp4', description: 'hijo evening ma bahira ghumi ra thyo' },
       { url: '/bird03.mp4', description: 'maja le basera khai ra cha' },
+    ]
+  },
+  {
+    id: 'note05-2025-10-25',
+    date: '2025-10-25',
+    type: 'note',
+    content: `Diwali`,
+    revealsPhotos: 'photos05-2025-10-25',
+  },
+  {
+    id: 'photos05-2025-10-25',
+    date: '2025-10-25',
+    type: 'photos',
+    items: [
+      { url: '/IMG_20251020_165631.jpg', description: 'Bhagni made these rangoli..' },
+      { url: '/IMG_20251020_165721.jpg'},
+      { url: '/video_20251022_081946.mp4', description: 'Govardhan puja ko din. Mom and Bhagni..' },
+      { url: '/IMG_20251020_205721.jpeg', description: 'Photo shoot..Mero mobile ko battery almost dead thyo, so maximum photo haru dai ko mobile ma cha. i will upload that too later..' },
+      { url: '/IMG_20251021_185935.jpg' },
+      { url: '/IMG_20251020_205921.jpeg' },
+      { url: '/IMG_20251005_135555~2.jpg', description: 'Butterfly who is trying to be a bat..' },
+      { url: '/IMG_20251012_162038.jpg', description: 'Chor pakda gaya' },
+      { url: '/Screenshot_2025-10-22-18-59-32.jpg', description: 'From google memories..so cute' },
     ]
   },
 ];
