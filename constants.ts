@@ -175,9 +175,9 @@ export const JOURNAL_ENTRIES: JournalEntry[] = [
       { url: '/IMG_20251020_205721.jpeg', description: 'Photo shoot..Mero mobile ko battery almost dead thyo, so maximum photo haru dai ko mobile ma cha. i will upload that too later..' },
       { url: '/IMG_20251021_185935.jpg' },
       { url: '/IMG_20251020_205921.jpeg' },
-      { url: '/IMG_20251005_135555~2.jpg', description: 'Butterfly who is trying to be a bat..' },
-      { url: '/IMG_20251012_162038.jpg', description: 'Chor pakda gaya' },
-      { url: '/Screenshot_2025-10-22-18-59-32.jpg', description: 'From google memories..so cute' },
+      { url: '/IMG_20251005_135555~2.jpg', description: 'Butterfly who is trying to be a bat🤣😂..' },
+      { url: '/IMG_20251012_162038.jpg', description: 'Chor pakda gaya😂' },
+      { url: '/Screenshot_2025-10-22-18-59-32.jpg', description: 'From google memories..so cute❤️😍' },
     ]
   },
 ];
