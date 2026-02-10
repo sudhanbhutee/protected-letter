@@ -1,4 +1,5 @@
 import React, { useState, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import PasswordPrompt from './components/PasswordPrompt';
 import LetterView from './components/LetterView';
 import { getLetter } from './services/letterService';
@@ -44,6 +45,7 @@ const App: React.FC = () => {
           {isAuthenticated && <LetterView entries={letterContent} />}
         </div>
       </div>
+      <Analytics />
     </div>
   );
 };
